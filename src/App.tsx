@@ -21,7 +21,7 @@ function App() {
        <Portfolio />
         <Contact />
       </main>
-      {/* <Footer /> */}
+      <Footer />
     </div>
   );
 }

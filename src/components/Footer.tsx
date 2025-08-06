@@ -25,21 +25,21 @@ const Footer: React.FC = () => {
   };
 
   return (
-    <footer className="bg-gray-900/80 backdrop-blur-lg border-t border-gray-800">
+    <footer className="bg-gray-900/80 backdrop-blur-lg border-t border-orange-800">
       <div className="container mx-auto px-6 py-8">
         <div className="flex flex-col md:flex-row justify-between items-center">
           <div className="flex items-center mb-4 md:mb-0">
             <div className="relative mr-2">
-              <div className="absolute inset-0 bg-cyan-400/30 rounded-md blur-sm"></div>
-              <div className="w-8 h-8 rounded-md bg-gradient-to-br from-indigo-600 to-purple-600 border border-indigo-400/30 flex items-center justify-center relative shadow-lg shadow-indigo-800/20">
+              <div className="absolute inset-0 bg-orange-400/30 rounded-md blur-sm"></div>
+              <div className="w-8 h-8 rounded-md bg-gradient-to-br from-orange-600 to-yellow-600 border border-indigo-400/30 flex items-center justify-center relative shadow-lg shadow-indigo-800/20">
                 <div className="absolute inset-[2px] bg-gray-900 rounded-[3px] flex items-center justify-center overflow-hidden">
-                  <div className="absolute inset-0 bg-gradient-to-br from-indigo-900/20 to-purple-900/20"></div>
-                  <div className="font-bold text-xs bg-gradient-to-r from-cyan-400 to-indigo-400 bg-clip-text text-transparent">FN</div>
+                  <div className="absolute inset-0 bg-gradient-to-br from-yellow-900/20 to-orange-900/20"></div>
+                  <div className="font-bold text-xs bg-gradient-to-r from-orange-400 to-yellow-400 bg-clip-text text-transparent">NU</div>
                 </div>
               </div>
             </div>
-            <div className="text-lg font-medium bg-gradient-to-r from-indigo-400 via-cyan-400 to-purple-400 bg-clip-text text-transparent flex items-center">
-              FutureNav
+            <div className="text-lg font-medium bg-gradient-to-r from-gray-400 via-gray-400 to-gray-400 bg-clip-text text-transparent flex items-center">
+              NovaUI
             </div>
           </div>
           
@@ -48,7 +48,7 @@ const Footer: React.FC = () => {
               <button
                 key={link.href}
                 onClick={() => scrollToSection(link.href)}
-                className="text-gray-400 hover:text-cyan-400 mx-2 transition-colors"
+                className="text-gray-400 hover:text-orange-400 mx-2 transition-colors"
               >
                 {link.label}
               </button>
@@ -56,19 +56,19 @@ const Footer: React.FC = () => {
           </div>
           
           <div className="flex space-x-3">
-            <a href="#" className="w-8 h-8 rounded-full bg-indigo-900/50 flex items-center justify-center text-white hover:bg-indigo-800 transition-colors">
+            <a href="#" className="w-8 h-8 rounded-full bg-orange-900/50 flex items-center justify-center text-white hover:bg-orange-800 transition-colors">
               <Twitter className="w-4 h-4" />
             </a>
-            <a href="#" className="w-8 h-8 rounded-full bg-indigo-900/50 flex items-center justify-center text-white hover:bg-indigo-800 transition-colors">
+            <a href="#" className="w-8 h-8 rounded-full bg-orange-900/50 flex items-center justify-center text-white hover:bg-orange-800 transition-colors">
               <Instagram className="w-4 h-4" />
             </a>
-            <a href="#" className="w-8 h-8 rounded-full bg-indigo-900/50 flex items-center justify-center text-white hover:bg-indigo-800 transition-colors">
+            <a href="#" className="w-8 h-8 rounded-full bg-orange-900/50 flex items-center justify-center text-white hover:bg-orange-800 transition-colors">
               <Linkedin className="w-4 h-4" />
             </a>
           </div>
         </div>
         <div className="text-center text-gray-500 text-sm mt-8">
-          © 2025 FutureNav. All rights reserved.
+          © 2025 NovaUI. All rights reserved.
         </div>
       </div>
     </footer>
