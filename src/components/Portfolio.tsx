@@ -3,23 +3,23 @@ import React from 'react';
 const Portfolio: React.FC = () => {
   const projects = [
     {
-      title: "AI Dashboard",
-      description: "Futuristic analytics interface with real-time data visualization",
-      gradient: "from-indigo-600/80 to-purple-600/80"
+      title: "Shopify Dashboard",
+      description: "Futuristic e-commerce analytics interface with real-time data visualization",
+      gradient: "from-orange-600/80 to-yellow-600/80"
     },
     {
-      title: "Crypto Platform", 
-      description: "Modern cryptocurrency trading platform with advanced charting",
+      title: "AREA", 
+      description: "Smart home automation platform for efficient energy management",
       gradient: "from-cyan-600/80 to-indigo-600/80"
     },
     {
-      title: "Smart Home UI",
-      description: "IoT control interface for next generation smart homes",
-      gradient: "from-purple-600/80 to-pink-600/80"
+      title: "Soul Connect",
+      description: "Social media platform for connecting with like-minded individuals",
+      gradient: "from-red-600/80 to-red-600/80"
     },
     {
-      title: "AR Navigation",
-      description: "Augmented reality navigation system for urban environments",
+      title: "Ecom Africa Pro",
+      description: "Online marketplace for buying and selling African products",
       gradient: "from-cyan-600/80 to-blue-600/80"
     }
   ];
@@ -30,10 +30,10 @@ const Portfolio: React.FC = () => {
         <div className="max-w-5xl mx-auto">
           <div className="text-center mb-12">
             <div className="inline-block mb-3">
-              <div className="text-xs text-cyan-400 tracking-widest uppercase mb-1">Our Work</div>
-              <div className="text-4xl md:text-5xl font-bold bg-gradient-to-r from-indigo-400 to-purple-400 bg-clip-text text-transparent">Featured Projects</div>
+              <div className="text-xs text-orange-400 tracking-widest uppercase mb-1">Our Work</div>
+              <div className="text-4xl md:text-5xl font-bold bg-gradient-to-r from-gray-400 to-gray-400 bg-clip-text text-transparent">Featured Projects</div>
             </div>
-            <div className="w-20 h-1 bg-gradient-to-r from-cyan-500 to-indigo-500 mx-auto"></div>
+            <div className="w-20 h-1 bg-gradient-to-r from-orange-500 to-yellow-500 mx-auto"></div>
           </div>
           
           <div className="grid md:grid-cols-2 gap-6">

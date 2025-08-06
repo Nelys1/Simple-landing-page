@@ -17,9 +17,9 @@ function App() {
         <Hero />
          
         <About />
-        {/*<Services />
-        <Portfolio />
-        <Contact /> */}
+        <Services />
+       <Portfolio />
+        <Contact />
       </main>
       {/* <Footer /> */}
     </div>

@@ -4,39 +4,39 @@ import { Palette, Code, Monitor, ArrowRight } from 'lucide-react';
 const Services: React.FC = () => {
   const services = [
     {
-      icon: <Palette className="w-5 h-5 text-indigo-300" />,
+      icon: <Palette className="w-5 h-5 text-orange-300" />,
       title: "UI Design",
       description: "Create stunning user interfaces with our futuristic design components and templates.",
-      colorScheme: "indigo",
+      colorScheme: "orange",
       link: "#"
     },
     {
-      icon: <Code className="w-5 h-5 text-purple-300" />,
+      icon: <Code className="w-5 h-5 text-orange-300" />,
       title: "Development",
       description: "Turn designs into functional websites with our clean, optimized code implementation.",
-      colorScheme: "purple",
+      colorScheme: "orange",
       link: "#"
     },
     {
-      icon: <Monitor className="w-5 h-5 text-cyan-300" />,
+      icon: <Monitor className="w-5 h-5 text-orange-300" />,
       title: "UX Research",
       description: "Improve user experience through data-driven insights and comprehensive user testing.",
-      colorScheme: "cyan",
+      colorScheme: "orange",
       link: "#"
     }
   ];
 
   const getColorClasses = (scheme: string) => {
     const colors = {
-      indigo: {
-        bg: "bg-indigo-500/5",
-        border: "border-indigo-500/20",
-        borderHover: "group-hover:border-indigo-500/40",
-        iconBg: "bg-indigo-900/60",
-        iconBgHover: "group-hover:bg-indigo-800/70",
-        text: "text-indigo-300",
-        textHover: "group-hover:text-indigo-200",
-        link: "text-indigo-400 hover:text-indigo-300"
+      orange: {
+        bg: "bg-orange-500/5",
+        border: "border-orange-500/20",
+        borderHover: "group-hover:border-orange-500/40",
+        iconBg: "bg-orange-900/60",
+        iconBgHover: "group-hover:bg-orange-800/70",
+        text: "text-orange-300",
+        textHover: "group-hover:text-orange-200",
+        link: "text-orange-400 hover:text-orange-300"
       },
       purple: {
         bg: "bg-purple-500/5",
@@ -68,10 +68,10 @@ const Services: React.FC = () => {
         <div className="max-w-5xl mx-auto">
           <div className="text-center mb-12">
             <div className="inline-block mb-3">
-              <div className="text-xs text-cyan-400 tracking-widest uppercase mb-1">What We Offer</div>
-              <div className="text-4xl md:text-5xl font-bold bg-gradient-to-r from-indigo-400 to-purple-400 bg-clip-text text-transparent">Our Services</div>
+              <div className="text-xs text-orange-400 tracking-widest uppercase mb-1">What We Offer</div>
+              <div className="text-4xl md:text-5xl font-bold bg-gradient-to-r from-gray-400 to-gray-400 bg-clip-text text-transparent">Our Services</div>
             </div>
-            <div className="w-20 h-1 bg-gradient-to-r from-cyan-500 to-indigo-500 mx-auto"></div>
+            <div className="w-20 h-1 bg-gradient-to-r from-orange-500 to-yellow-500 mx-auto"></div>
           </div>
           <div className="grid md:grid-cols-3 gap-6">
             {services.map((service, index) => {
